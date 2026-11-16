@@ -16,12 +16,6 @@ repository = "https://github.com/gabrielfalcao/isoextract"
 keywords = ["ISO", "extractor", "unix", "system"]
 authors = ["Gabriel DeMoura <gabrielteratos@gmail.com>"]
 categories = ["command-line-interface"]
-# default-run = "hex-to-bin"
-# # default-run = "terminal-info"
-# # default-run = "contrast"
-
-
-
 
 [lib]
 name = "isoextract"
